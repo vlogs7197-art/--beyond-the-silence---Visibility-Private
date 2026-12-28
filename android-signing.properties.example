@@ -1,0 +1,7 @@
+# Copy this file to android/keystore.properties on your LOCAL build machine only.
+# NEVER commit your real keystore (.jks) or passwords to Git.
+
+storeFile=release-upload.jks
+storePassword=CHANGE_ME
+keyAlias=beyondthesilence
+keyPassword=CHANGE_ME

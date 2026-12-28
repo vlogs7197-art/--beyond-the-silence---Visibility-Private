@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Silence",
+  "description": "A cinematic 3D open-world story adventure game about Muzammil, his intelligent AI companion Aariz, and his childhood friend Subhan in the mysterious valley of Solmere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
