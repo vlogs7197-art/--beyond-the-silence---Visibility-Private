@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - master
+      - build-android-apk-20261228
   workflow_dispatch:
     inputs:
       api_base_url:
